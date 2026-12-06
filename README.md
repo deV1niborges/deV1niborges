@@ -14,7 +14,7 @@
 
 ## 01 / About Me
 
-<img align="right" width="220" alt="Custom Octocat" src="./mascot.png"/>
+<img align="right" width="140" alt="Custom Octocat" src="./mascot.png"/>
 
 Meu interesse pela tecnologia começou com o sonho de me tornar engenheiro. Foi na programação que descobri uma maneira de unir criatividade, raciocínio lógico e engenharia para construir soluções reais.
 
