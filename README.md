@@ -13,9 +13,7 @@
 ---
 
 ## 01 / About Me
-
-<img align="right" width="140" alt="Custom Octocat" src="./mascot.png"/>
-
+<img align="right" width="90" alt="Custom Octocat" src="./mascot.png"/>
 Meu interesse pela tecnologia começou com o sonho de me tornar engenheiro. Foi na programação que descobri uma maneira de unir criatividade, raciocínio lógico e engenharia para construir soluções reais.
 
 Atualmente, curso **Análise e Desenvolvimento de Sistemas (ADS)** e possuo experiência prática em desenvolvimento Front-End. Estou expandindo meus conhecimentos para Full Stack e Inteligência Artificial, com o objetivo de me tornar um **AI Engineer**.
