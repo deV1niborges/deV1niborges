@@ -72,7 +72,7 @@ Gosto de entender o porquê das coisas, enfrentar novos desafios e transformar c
 <h3>Ready to contribute. Driven to evolve.</h3>
 
 Estou aberto a oportunidades de estágio, novos desafios e conexões profissionais.
-
+<img width="90" alt="Animated Octocat" src="https://raw.githubusercontent.com/deV1niborges/deV1niborges/main/mascot.gif"/>
 <br><br>
 
 <a href="https://dev1niborges.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"/></a>
