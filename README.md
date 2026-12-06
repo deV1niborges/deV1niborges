@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" alt="Vinicius Borges" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:172554,70:075985,100:5B21B6&height=200&section=header&text=VINICIUS%20BORGES&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%2F%2F%20AI%20ENGINEERING&descAlignY=60&descSize=14"/>
@@ -10,10 +9,12 @@
 
 </div>
 
+<img align="right" width="90" alt="Custom Octocat" src="./mascot.png"/>
+
 ---
 
 ## 01 / About Me
-<img align="right" width="90" alt="Custom Octocat" src="./mascot.png"/>
+
 Meu interesse pela tecnologia começou com o sonho de me tornar engenheiro. Foi na programação que descobri uma maneira de unir criatividade, raciocínio lógico e engenharia para construir soluções reais.
 
 Atualmente, curso **Análise e Desenvolvimento de Sistemas (ADS)** e possuo experiência prática em desenvolvimento Front-End. Estou expandindo meus conhecimentos para Full Stack e Inteligência Artificial, com o objetivo de me tornar um **AI Engineer**.
