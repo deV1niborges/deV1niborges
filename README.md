@@ -10,11 +10,12 @@
 
 </div>
 
+<img align="right" width="90" alt="Custom Octocat" src="https://raw.githubusercontent.com/deV1niborges/deV1niborges/main/mascot.png"/>
+
+
 ---
 
 ## 01 / About Me
-
-<img align="right" width="90" alt="Custom Octocat" src="https://raw.githubusercontent.com/deV1niborges/deV1niborges/main/mascot.png"/>
 
 Meu interesse pela tecnologia começou com o sonho de me tornar engenheiro. Foi na programação que descobri uma maneira de unir criatividade, raciocínio lógico e engenharia para construir soluções reais.
 
